@@ -1,0 +1,21 @@
+{
+  "alpha_gru": 0.95,
+  "validation_hard_ndcg": 0.26163461175097924,
+  "base_best": 29,
+  "content_best": 30,
+  "score_normalization": "per query z-score, ddof=0, minimum std=1e-8",
+  "features": [
+    "brand_id",
+    "c2_id",
+    "word_0",
+    "word_1",
+    "word_2",
+    "word_3",
+    "word_4",
+    "word_5",
+    "word_6",
+    "word_7",
+    "word_8",
+    "word_9"
+  ]
+}

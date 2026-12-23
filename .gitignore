@@ -1,0 +1,16 @@
+/.venv/
+/artifacts/
+/data/
+/MerRec_Win11/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.exe
+*.zip
+*.parquet
+*.pt
+*.npy
+*.bin
+.env
+Thumbs.db
+.DS_Store

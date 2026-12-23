@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4f6f5">
+  <title>MerRec · Рекомендации</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<header>
+  <div class="shell bar">
+    <div class="logo"><img src="/icon.svg" alt="" width="36" height="36">MerRec<span>AI</span></div>
+    <div class="model"><i></i><span id="status">Загрузка…</span></div>
+    <div class="spacer"></div>
+    <button data-cmd="explain" class="plain" id="about">Как это работает</button>
+    <button data-cmd="fullscreen" class="plain square" id="fullscreen" aria-label="На весь экран" title="На весь экран"></button>
+    <span class="divider"></span>
+    <button data-cmd="reset" class="plain" id="reset">Сбросить</button>
+  </div>
+</header>
+<main class="shell" id="workspace" hidden>
+  <nav id="profiles" aria-label="Сценарии поведения"></nav>
+  <div class="layout">
+    <aside>
+      <section class="history panel">
+        <div id="history-bar"></div>
+        <div id="timeline"></div>
+        <div class="actions"><button data-cmd="catalog" class="primary" id="add">Добавить товар</button></div>
+      </section>
+      <button class="attention" data-cmd="explain" id="mini"></button>
+    </aside>
+    <section class="results" aria-label="Рекомендации">
+      <div id="result-bar"></div>
+      <div id="cards"></div>
+    </section>
+  </div>
+  <footer><span id="stats"></span><button data-cmd="credits">О данных MerRec</button></footer>
+</main>
+<div id="loading" role="status">Подключаем каталог…</div>
+<div id="announce" aria-live="polite" class="sr"></div>
+<div id="toast" role="status" hidden></div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+</body>
+</html>

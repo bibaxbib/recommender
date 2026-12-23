@@ -1,0 +1,4 @@
+﻿Сценарий,История,Цель,Первые рекомендации,Популярность,GRU,Linear + GRU
+Успех при смене группы,Просмотр · Girls dresses [12516_161] → Просмотр · Girls dresses [0_160] → Просмотр · Girls dresses [5438_161],Girls dresses [0_160],Girls dresses [0_160]  /  Girls dresses [0_161]  /  Girls dresses [3373_160],—,7,1
+Промах в доступном каталоге,Просмотр · Dresses [19058_716] → Нравится · Dresses [19058_716] → Нравится · Dresses [19058_716],Antique [0_1420],Dresses [0_1095]  /  Dresses [0_717]  /  Dresses [0_716],—,—,—
+Цель вне каталога,Просмотр · Dresses [15751_717] → Просмотр · Dresses [0_717] → Просмотр · Dresses [22105_1093],Skirts [8170_353],Dresses [0_1093]  /  Dresses [22105_1093]  /  Dresses [0_717],—,—,—
